@@ -1,4 +1,4 @@
-# [OSINT] koreaboo — Dizzer-mif-fix
+# [OSINT] koreaboo - mistermobius
 
 **Category:** OSINT  
 **Difficulty:** 150 pts  
