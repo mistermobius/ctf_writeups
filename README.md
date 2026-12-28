@@ -1,2 +1,10 @@
-# ctf_writeups
-Writeups and solve scripts for Capture The Flag (CTF) challenges.
+# CTF-writeups
+```
+    __
+___( o)>  quack
+\ <_. )
+ `---'
+```
+A dump of my CTF writeups, scripts, and occasional lucky guesses.
+
+Thank you for your time <3
