@@ -13,5 +13,5 @@ Writeups, solve scripts, and notes from the challenges I solved during **idktheC
 | Challenge | Category | Points | Writeup |
 | :--- | :--- | :---: | :---: |
 | Ocean Source Intelligence | OSINT | 300 | [Read](./ocean-source-intelligence/README.md) |
-
+| koreaboo | OSINT | 150 | [Read](./koreaboo/readme.md) |
 
